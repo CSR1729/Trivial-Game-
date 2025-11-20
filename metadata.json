@@ -1,0 +1,5 @@
+{
+  "name": "Nexus Trivia",
+  "description": "A multiplayer party trivia game powered by Gemini. Players compete in real-time on a single device with categories like Movies, History, and Science.",
+  "requestFramePermissions": []
+}
